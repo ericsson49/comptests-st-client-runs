@@ -1,0 +1,1187 @@
+<testsuites>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMainnet_Altair_LightClient_SingleMerkleProof">
+		<testcase classname="go_default_test" name="TestMainnet_Altair_LightClient_SingleMerkleProof" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMainnet_Altair_LightClient_SingleMerkleProof (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/light_client/single_merkle_proof: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMainnet_Altair_LightClient_UpdateRanking">
+		<testcase classname="go_default_test" name="TestMainnet_Altair_LightClient_UpdateRanking" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMainnet_Altair_LightClient_UpdateRanking (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/light_client/update_ranking/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMainnet_Bellatrix_LightClient_SingleMerkleProof">
+		<testcase classname="go_default_test" name="TestMainnet_Bellatrix_LightClient_SingleMerkleProof" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMainnet_Bellatrix_LightClient_SingleMerkleProof (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/light_client/single_merkle_proof: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMainnet_Bellatrix_LightClient_UpdateRanking">
+		<testcase classname="go_default_test" name="TestMainnet_Bellatrix_LightClient_UpdateRanking" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMainnet_Bellatrix_LightClient_UpdateRanking (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/light_client/update_ranking/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMainnet_Capella_LightClient_SingleMerkleProof">
+		<testcase classname="go_default_test" name="TestMainnet_Capella_LightClient_SingleMerkleProof" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMainnet_Capella_LightClient_SingleMerkleProof (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/light_client/single_merkle_proof: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMainnet_Capella_LightClient_UpdateRanking">
+		<testcase classname="go_default_test" name="TestMainnet_Capella_LightClient_UpdateRanking" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMainnet_Capella_LightClient_UpdateRanking (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/light_client/update_ranking/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMainnet_Deneb_LightClient_SingleMerkleProof">
+		<testcase classname="go_default_test" name="TestMainnet_Deneb_LightClient_SingleMerkleProof" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMainnet_Deneb_LightClient_SingleMerkleProof (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/light_client/single_merkle_proof: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMainnet_Deneb_LightClient_UpdateRanking">
+		<testcase classname="go_default_test" name="TestMainnet_Deneb_LightClient_UpdateRanking" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMainnet_Deneb_LightClient_UpdateRanking (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/light_client/update_ranking/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMainnet_Deneb_MerkleProof">
+		<testcase classname="go_default_test" name="TestMainnet_Deneb_MerkleProof" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMainnet_Deneb_MerkleProof (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/merkle_proof/single_merkle_proof: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMainnet_Electra_Operations_DepositRequests">
+		<testcase classname="go_default_test" name="TestMainnet_Electra_Operations_DepositRequests" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMainnet_Electra_Operations_DepositRequests (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/operations/deposit_request/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMainnet_Fulu_Operations_DepositRequests">
+		<testcase classname="go_default_test" name="TestMainnet_Fulu_Operations_DepositRequests" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMainnet_Fulu_Operations_DepositRequests (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/operations/deposit_request/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_EpochProcessing_EffectiveBalanceUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_EpochProcessing_EffectiveBalanceUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_EpochProcessing_EffectiveBalanceUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/epoch_processing/effective_balance_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_EpochProcessing_Eth1DataReset">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_EpochProcessing_Eth1DataReset" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_EpochProcessing_Eth1DataReset (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/epoch_processing/eth1_data_reset/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_EpochProcessing_HistoricalRootsUpdate">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_EpochProcessing_HistoricalRootsUpdate" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_EpochProcessing_HistoricalRootsUpdate (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/epoch_processing/historical_roots_update/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_EpochProcessing_InactivityUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_EpochProcessing_InactivityUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_EpochProcessing_InactivityUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/epoch_processing/inactivity_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_EpochProcessing_JustificationAndFinalization">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_EpochProcessing_JustificationAndFinalization" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_EpochProcessing_JustificationAndFinalization (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/epoch_processing/justification_and_finalization/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_EpochProcessing_ParticipationFlag">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_EpochProcessing_ParticipationFlag" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_EpochProcessing_ParticipationFlag (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/epoch_processing/participation_flag_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_EpochProcessing_RandaoMixesReset">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_EpochProcessing_RandaoMixesReset" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_EpochProcessing_RandaoMixesReset (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/epoch_processing/randao_mixes_reset/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_EpochProcessing_ResetRegistryUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_EpochProcessing_ResetRegistryUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_EpochProcessing_ResetRegistryUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/epoch_processing/registry_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_EpochProcessing_RewardsAndPenalties">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_EpochProcessing_RewardsAndPenalties" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_EpochProcessing_RewardsAndPenalties (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/epoch_processing/rewards_and_penalties/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_EpochProcessing_Slashings">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_EpochProcessing_Slashings" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_EpochProcessing_Slashings (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/epoch_processing/slashings/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_EpochProcessing_SlashingsReset">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_EpochProcessing_SlashingsReset" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_EpochProcessing_SlashingsReset (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/epoch_processing/slashings_reset/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_EpochProcessing_SyncCommitteeUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_EpochProcessing_SyncCommitteeUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_EpochProcessing_SyncCommitteeUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/epoch_processing/sync_committee_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_FastConfirmation">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_FastConfirmation" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_FastConfirmation (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/fast_confirmation: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_Finality">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_Finality" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_Finality (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/finality/finality/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_Forkchoice">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_Forkchoice" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_Forkchoice (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/fork_choice: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_Operations_Attestation">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_Operations_Attestation" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_Operations_Attestation (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/operations/attestation/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_Operations_AttesterSlashing">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_Operations_AttesterSlashing" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_Operations_AttesterSlashing (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/operations/attester_slashing/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_Operations_BlockHeader">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_Operations_BlockHeader" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_Operations_BlockHeader (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/operations/block_header/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_Operations_Deposit">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_Operations_Deposit" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_Operations_Deposit (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/operations/deposit/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_Operations_ProposerSlashing">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_Operations_ProposerSlashing" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_Operations_ProposerSlashing (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/operations/proposer_slashing/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_Operations_SyncCommittee">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_Operations_SyncCommittee" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_Operations_SyncCommittee (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/operations/sync_aggregate/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_Operations_VoluntaryExit">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_Operations_VoluntaryExit" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_Operations_VoluntaryExit (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/operations/voluntary_exit/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_Random">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_Random" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_Random (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/random/random/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_Rewards">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_Rewards" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_Rewards (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/rewards: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_SSZStatic">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_SSZStatic" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_SSZStatic (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/ssz_static: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_Sanity_Blocks">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_Sanity_Blocks" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_Sanity_Blocks (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/sanity/blocks/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_Sanity_Slots">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_Sanity_Slots" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_Sanity_Slots (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/sanity/slots/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_Transition">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_Transition" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_Transition (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/transition/core/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Altair_UpgradeToAltair">
+		<testcase classname="go_default_test" name="TestMinimal_Altair_UpgradeToAltair" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Altair_UpgradeToAltair (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/altair/fork/fork/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_EpochProcessing_EffectiveBalanceUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_EpochProcessing_EffectiveBalanceUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_EpochProcessing_EffectiveBalanceUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/epoch_processing/effective_balance_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_EpochProcessing_Eth1DataReset">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_EpochProcessing_Eth1DataReset" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_EpochProcessing_Eth1DataReset (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/epoch_processing/eth1_data_reset/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_EpochProcessing_HistoricalRootsUpdate">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_EpochProcessing_HistoricalRootsUpdate" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_EpochProcessing_HistoricalRootsUpdate (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/epoch_processing/historical_roots_update/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_EpochProcessing_InactivityUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_EpochProcessing_InactivityUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_EpochProcessing_InactivityUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/epoch_processing/inactivity_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_EpochProcessing_JustificationAndFinalization">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_EpochProcessing_JustificationAndFinalization" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_EpochProcessing_JustificationAndFinalization (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/epoch_processing/justification_and_finalization/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_EpochProcessing_ParticipationFlag">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_EpochProcessing_ParticipationFlag" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_EpochProcessing_ParticipationFlag (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/epoch_processing/participation_flag_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_EpochProcessing_RandaoMixesReset">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_EpochProcessing_RandaoMixesReset" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_EpochProcessing_RandaoMixesReset (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/epoch_processing/randao_mixes_reset/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_EpochProcessing_ResetRegistryUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_EpochProcessing_ResetRegistryUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_EpochProcessing_ResetRegistryUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/epoch_processing/registry_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_EpochProcessing_RewardsAndPenalties">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_EpochProcessing_RewardsAndPenalties" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_EpochProcessing_RewardsAndPenalties (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/epoch_processing/rewards_and_penalties/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_EpochProcessing_Slashings">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_EpochProcessing_Slashings" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_EpochProcessing_Slashings (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/epoch_processing/slashings/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_EpochProcessing_SlashingsReset">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_EpochProcessing_SlashingsReset" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_EpochProcessing_SlashingsReset (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/epoch_processing/slashings_reset/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_EpochProcessing_SyncCommitteeUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_EpochProcessing_SyncCommitteeUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_EpochProcessing_SyncCommitteeUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/epoch_processing/sync_committee_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_FastConfirmation">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_FastConfirmation" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_FastConfirmation (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/fast_confirmation: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_Finality">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_Finality" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_Finality (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/finality/finality/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_Forkchoice">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_Forkchoice" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_Forkchoice (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/fork_choice: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_Operations_Attestation">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_Operations_Attestation" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_Operations_Attestation (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/operations/attestation/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_Operations_AttesterSlashing">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_Operations_AttesterSlashing" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_Operations_AttesterSlashing (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/operations/attester_slashing/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_Operations_BlockHeader">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_Operations_BlockHeader" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_Operations_BlockHeader (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/operations/block_header/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_Operations_Deposit">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_Operations_Deposit" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_Operations_Deposit (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/operations/deposit/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_Operations_PayloadExecution">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_Operations_PayloadExecution" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_Operations_PayloadExecution (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/operations/execution_payload/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_Operations_ProposerSlashing">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_Operations_ProposerSlashing" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_Operations_ProposerSlashing (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/operations/proposer_slashing/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_Operations_SyncCommittee">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_Operations_SyncCommittee" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_Operations_SyncCommittee (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/operations/sync_aggregate/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_Operations_VoluntaryExit">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_Operations_VoluntaryExit" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_Operations_VoluntaryExit (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/operations/voluntary_exit/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_Random">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_Random" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_Random (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/random/random/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_Rewards">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_Rewards" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_Rewards (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/rewards: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_SSZStatic">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_SSZStatic" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_SSZStatic (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/ssz_static: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_Sanity_Blocks">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_Sanity_Blocks" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_Sanity_Blocks (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/sanity/blocks/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_Sanity_Slots">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_Sanity_Slots" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_Sanity_Slots (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/sanity/slots/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_Transition">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_Transition" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_Transition (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/transition/core/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Bellatrix_UpgradeToBellatrix">
+		<testcase classname="go_default_test" name="TestMinimal_Bellatrix_UpgradeToBellatrix" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Bellatrix_UpgradeToBellatrix (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/bellatrix/fork/fork/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_EpochProcessing_EffectiveBalanceUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_EpochProcessing_EffectiveBalanceUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_EpochProcessing_EffectiveBalanceUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/epoch_processing/effective_balance_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_EpochProcessing_Eth1DataReset">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_EpochProcessing_Eth1DataReset" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_EpochProcessing_Eth1DataReset (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/epoch_processing/eth1_data_reset/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_EpochProcessing_HistoricalSummariesUpdate">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_EpochProcessing_HistoricalSummariesUpdate" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_EpochProcessing_HistoricalSummariesUpdate (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/epoch_processing/historical_summaries_update/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_EpochProcessing_InactivityUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_EpochProcessing_InactivityUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_EpochProcessing_InactivityUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/epoch_processing/inactivity_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_EpochProcessing_JustificationAndFinalization">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_EpochProcessing_JustificationAndFinalization" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_EpochProcessing_JustificationAndFinalization (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/epoch_processing/justification_and_finalization/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_EpochProcessing_ParticipationFlag">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_EpochProcessing_ParticipationFlag" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_EpochProcessing_ParticipationFlag (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/epoch_processing/participation_flag_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_EpochProcessing_RandaoMixesReset">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_EpochProcessing_RandaoMixesReset" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_EpochProcessing_RandaoMixesReset (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/epoch_processing/randao_mixes_reset/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_EpochProcessing_ResetRegistryUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_EpochProcessing_ResetRegistryUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_EpochProcessing_ResetRegistryUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/epoch_processing/registry_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_EpochProcessing_RewardsAndPenalties">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_EpochProcessing_RewardsAndPenalties" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_EpochProcessing_RewardsAndPenalties (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/epoch_processing/rewards_and_penalties/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_EpochProcessing_Slashings">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_EpochProcessing_Slashings" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_EpochProcessing_Slashings (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/epoch_processing/slashings/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_EpochProcessing_SlashingsReset">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_EpochProcessing_SlashingsReset" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_EpochProcessing_SlashingsReset (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/epoch_processing/slashings_reset/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_EpochProcessing_SyncCommitteeUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_EpochProcessing_SyncCommitteeUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_EpochProcessing_SyncCommitteeUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/epoch_processing/sync_committee_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_FastConfirmation">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_FastConfirmation" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_FastConfirmation (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/fast_confirmation: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_Finality">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_Finality" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_Finality (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/finality/finality/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_Forkchoice">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_Forkchoice" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_Forkchoice (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/fork_choice: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_Operations_Attestation">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_Operations_Attestation" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_Operations_Attestation (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/operations/attestation/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_Operations_AttesterSlashing">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_Operations_AttesterSlashing" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_Operations_AttesterSlashing (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/operations/attester_slashing/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_Operations_BLSToExecutionChange">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_Operations_BLSToExecutionChange" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_Operations_BLSToExecutionChange (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/operations/bls_to_execution_change/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_Operations_BlockHeader">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_Operations_BlockHeader" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_Operations_BlockHeader (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/operations/block_header/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_Operations_Deposit">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_Operations_Deposit" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_Operations_Deposit (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/operations/deposit/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_Operations_PayloadExecution">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_Operations_PayloadExecution" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_Operations_PayloadExecution (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/operations/execution_payload/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_Operations_ProposerSlashing">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_Operations_ProposerSlashing" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_Operations_ProposerSlashing (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/operations/proposer_slashing/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_Operations_SyncCommittee">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_Operations_SyncCommittee" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_Operations_SyncCommittee (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/operations/sync_aggregate/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_Operations_VoluntaryExit">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_Operations_VoluntaryExit" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_Operations_VoluntaryExit (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/operations/voluntary_exit/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_Operations_Withdrawals">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_Operations_Withdrawals" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_Operations_Withdrawals (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/operations/withdrawals/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_Random">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_Random" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_Random (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/random/random/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_Rewards">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_Rewards" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_Rewards (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/rewards: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_SSZStatic">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_SSZStatic" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_SSZStatic (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/ssz_static: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_Sanity_Blocks">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_Sanity_Blocks" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_Sanity_Blocks (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/sanity/blocks/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_Sanity_Slots">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_Sanity_Slots" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_Sanity_Slots (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/sanity/slots/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_Transition">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_Transition" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_Transition (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/transition/core/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Capella_UpgradeToCapella">
+		<testcase classname="go_default_test" name="TestMinimal_Capella_UpgradeToCapella" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Capella_UpgradeToCapella (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/capella/fork/fork/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_EpochProcessing_EffectiveBalanceUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_EpochProcessing_EffectiveBalanceUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_EpochProcessing_EffectiveBalanceUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/epoch_processing/effective_balance_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_EpochProcessing_Eth1DataReset">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_EpochProcessing_Eth1DataReset" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_EpochProcessing_Eth1DataReset (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/epoch_processing/eth1_data_reset/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_EpochProcessing_HistoricalSummariesUpdate">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_EpochProcessing_HistoricalSummariesUpdate" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_EpochProcessing_HistoricalSummariesUpdate (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/epoch_processing/historical_summaries_update/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_EpochProcessing_InactivityUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_EpochProcessing_InactivityUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_EpochProcessing_InactivityUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/epoch_processing/inactivity_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_EpochProcessing_JustificationAndFinalization">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_EpochProcessing_JustificationAndFinalization" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_EpochProcessing_JustificationAndFinalization (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/epoch_processing/justification_and_finalization/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_EpochProcessing_ParticipationFlag">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_EpochProcessing_ParticipationFlag" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_EpochProcessing_ParticipationFlag (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/epoch_processing/participation_flag_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_EpochProcessing_RandaoMixesReset">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_EpochProcessing_RandaoMixesReset" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_EpochProcessing_RandaoMixesReset (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/epoch_processing/randao_mixes_reset/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_EpochProcessing_ResetRegistryUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_EpochProcessing_ResetRegistryUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_EpochProcessing_ResetRegistryUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/epoch_processing/registry_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_EpochProcessing_RewardsAndPenalties">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_EpochProcessing_RewardsAndPenalties" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_EpochProcessing_RewardsAndPenalties (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/epoch_processing/rewards_and_penalties/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_EpochProcessing_Slashings">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_EpochProcessing_Slashings" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_EpochProcessing_Slashings (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/epoch_processing/slashings/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_EpochProcessing_SlashingsReset">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_EpochProcessing_SlashingsReset" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_EpochProcessing_SlashingsReset (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/epoch_processing/slashings_reset/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_EpochProcessing_SyncCommitteeUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_EpochProcessing_SyncCommitteeUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_EpochProcessing_SyncCommitteeUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/epoch_processing/sync_committee_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_FastConfirmation">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_FastConfirmation" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_FastConfirmation (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/fast_confirmation: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_Finality">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_Finality" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_Finality (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/finality/finality/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_Forkchoice">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_Forkchoice" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_Forkchoice (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/fork_choice: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_Operations_Attestation">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_Operations_Attestation" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_Operations_Attestation (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/operations/attestation/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_Operations_AttesterSlashing">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_Operations_AttesterSlashing" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_Operations_AttesterSlashing (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/operations/attester_slashing/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_Operations_BLSToExecutionChange">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_Operations_BLSToExecutionChange" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_Operations_BLSToExecutionChange (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/operations/bls_to_execution_change/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_Operations_BlockHeader">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_Operations_BlockHeader" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_Operations_BlockHeader (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/operations/block_header/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_Operations_Deposit">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_Operations_Deposit" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_Operations_Deposit (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/operations/deposit/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_Operations_PayloadExecution">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_Operations_PayloadExecution" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_Operations_PayloadExecution (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/operations/execution_payload/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_Operations_ProposerSlashing">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_Operations_ProposerSlashing" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_Operations_ProposerSlashing (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/operations/proposer_slashing/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_Operations_SyncCommittee">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_Operations_SyncCommittee" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_Operations_SyncCommittee (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/operations/sync_aggregate/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_Operations_VoluntaryExit">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_Operations_VoluntaryExit" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_Operations_VoluntaryExit (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/operations/voluntary_exit/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_Operations_Withdrawals">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_Operations_Withdrawals" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_Operations_Withdrawals (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/operations/withdrawals/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_Random">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_Random" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_Random (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/random/random/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_Rewards">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_Rewards" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_Rewards (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/rewards: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_SSZStatic">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_SSZStatic" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_SSZStatic (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/ssz_static: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_Sanity_Blocks">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_Sanity_Blocks" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_Sanity_Blocks (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/sanity/blocks/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_Sanity_Slots">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_Sanity_Slots" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_Sanity_Slots (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/sanity/slots/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Deneb_Transition">
+		<testcase classname="go_default_test" name="TestMinimal_Deneb_Transition" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Deneb_Transition (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/transition/core/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_EpochProcessing_Eth1DataReset">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_EpochProcessing_Eth1DataReset" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_EpochProcessing_Eth1DataReset (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/epoch_processing/eth1_data_reset/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_EpochProcessing_HistoricalSummariesUpdate">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_EpochProcessing_HistoricalSummariesUpdate" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_EpochProcessing_HistoricalSummariesUpdate (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/epoch_processing/historical_summaries_update/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_EpochProcessing_InactivityUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_EpochProcessing_InactivityUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_EpochProcessing_InactivityUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/epoch_processing/inactivity_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_EpochProcessing_JustificationAndFinalization">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_EpochProcessing_JustificationAndFinalization" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_EpochProcessing_JustificationAndFinalization (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/epoch_processing/justification_and_finalization/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_EpochProcessing_ParticipationFlag">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_EpochProcessing_ParticipationFlag" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_EpochProcessing_ParticipationFlag (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/epoch_processing/participation_flag_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_EpochProcessing_PendingConsolidations">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_EpochProcessing_PendingConsolidations" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_EpochProcessing_PendingConsolidations (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/epoch_processing/pending_consolidations/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_EpochProcessing_PendingDeposits">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_EpochProcessing_PendingDeposits" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_EpochProcessing_PendingDeposits (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/epoch_processing/pending_deposits/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_EpochProcessing_RandaoMixesReset">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_EpochProcessing_RandaoMixesReset" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_EpochProcessing_RandaoMixesReset (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/epoch_processing/randao_mixes_reset/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_EpochProcessing_RegistryUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_EpochProcessing_RegistryUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_EpochProcessing_RegistryUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/epoch_processing/registry_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_EpochProcessing_RewardsAndPenalties">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_EpochProcessing_RewardsAndPenalties" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_EpochProcessing_RewardsAndPenalties (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/epoch_processing/rewards_and_penalties/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_EpochProcessing_Slashings">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_EpochProcessing_Slashings" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_EpochProcessing_Slashings (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/epoch_processing/slashings/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_EpochProcessing_SlashingsReset">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_EpochProcessing_SlashingsReset" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_EpochProcessing_SlashingsReset (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/epoch_processing/slashings_reset/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_EpochProcessing_SyncCommitteeUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_EpochProcessing_SyncCommitteeUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_EpochProcessing_SyncCommitteeUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/epoch_processing/sync_committee_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_FastConfirmation">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_FastConfirmation" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_FastConfirmation (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/fast_confirmation: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_Finality">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_Finality" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_Finality (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/finality/finality/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_Forkchoice">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_Forkchoice" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_Forkchoice (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/fork_choice: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_LightClient_SingleMerkleProof">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_LightClient_SingleMerkleProof" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_LightClient_SingleMerkleProof (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/light_client/single_merkle_proof: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_LightClient_UpdateRanking">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_LightClient_UpdateRanking" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_LightClient_UpdateRanking (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/light_client/update_ranking/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_MerkleProof">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_MerkleProof" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_MerkleProof (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/merkle_proof/single_merkle_proof: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_Operations_Attestation">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_Operations_Attestation" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_Operations_Attestation (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/operations/attestation/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_Operations_AttesterSlashing">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_Operations_AttesterSlashing" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_Operations_AttesterSlashing (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/operations/attester_slashing/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_Operations_BLSToExecutionChange">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_Operations_BLSToExecutionChange" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_Operations_BLSToExecutionChange (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/operations/bls_to_execution_change/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_Operations_BlockHeader">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_Operations_BlockHeader" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_Operations_BlockHeader (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/operations/block_header/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_Operations_Consolidation">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_Operations_Consolidation" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_Operations_Consolidation (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/operations/consolidation_request/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_Operations_Deposit">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_Operations_Deposit" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_Operations_Deposit (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/operations/deposit/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_Operations_PayloadExecution">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_Operations_PayloadExecution" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_Operations_PayloadExecution (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/operations/execution_payload/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_Operations_ProposerSlashing">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_Operations_ProposerSlashing" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_Operations_ProposerSlashing (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/operations/proposer_slashing/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_Operations_SyncCommittee">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_Operations_SyncCommittee" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_Operations_SyncCommittee (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/operations/sync_aggregate/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_Operations_VoluntaryExit">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_Operations_VoluntaryExit" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_Operations_VoluntaryExit (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/operations/voluntary_exit/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_Operations_WithdrawalRequest">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_Operations_WithdrawalRequest" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_Operations_WithdrawalRequest (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/operations/withdrawal_request/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_Operations_Withdrawals">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_Operations_Withdrawals" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_Operations_Withdrawals (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/operations/withdrawals/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_Random">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_Random" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_Random (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/random/random/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_Rewards">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_Rewards" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_Rewards (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/rewards: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_SSZStatic">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_SSZStatic" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_SSZStatic (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/ssz_static: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_Sanity_Blocks">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_Sanity_Blocks" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_Sanity_Blocks (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/sanity/blocks/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_Sanity_Slots">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_Sanity_Slots" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_Sanity_Slots (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/sanity/slots/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Electra_Transition">
+		<testcase classname="go_default_test" name="TestMinimal_Electra_Transition" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Electra_Transition (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/transition/core/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_EpochProcessing_Eth1DataReset">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_EpochProcessing_Eth1DataReset" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_EpochProcessing_Eth1DataReset (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/epoch_processing/eth1_data_reset/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_EpochProcessing_HistoricalSummariesUpdate">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_EpochProcessing_HistoricalSummariesUpdate" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_EpochProcessing_HistoricalSummariesUpdate (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/epoch_processing/historical_summaries_update/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_EpochProcessing_InactivityUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_EpochProcessing_InactivityUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_EpochProcessing_InactivityUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/epoch_processing/inactivity_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_EpochProcessing_JustificationAndFinalization">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_EpochProcessing_JustificationAndFinalization" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_EpochProcessing_JustificationAndFinalization (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/epoch_processing/justification_and_finalization/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_EpochProcessing_ParticipationFlag">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_EpochProcessing_ParticipationFlag" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_EpochProcessing_ParticipationFlag (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/epoch_processing/participation_flag_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_EpochProcessing_PendingConsolidations">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_EpochProcessing_PendingConsolidations" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_EpochProcessing_PendingConsolidations (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/epoch_processing/pending_consolidations/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_EpochProcessing_PendingDeposits">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_EpochProcessing_PendingDeposits" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_EpochProcessing_PendingDeposits (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/epoch_processing/pending_deposits/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_EpochProcessing_RandaoMixesReset">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_EpochProcessing_RandaoMixesReset" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_EpochProcessing_RandaoMixesReset (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/epoch_processing/randao_mixes_reset/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_EpochProcessing_RegistryUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_EpochProcessing_RegistryUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_EpochProcessing_RegistryUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/epoch_processing/registry_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_EpochProcessing_RewardsAndPenalties">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_EpochProcessing_RewardsAndPenalties" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_EpochProcessing_RewardsAndPenalties (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/epoch_processing/rewards_and_penalties/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_EpochProcessing_Slashings">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_EpochProcessing_Slashings" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_EpochProcessing_Slashings (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/epoch_processing/slashings/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_EpochProcessing_SlashingsReset">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_EpochProcessing_SlashingsReset" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_EpochProcessing_SlashingsReset (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/epoch_processing/slashings_reset/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_EpochProcessing_SyncCommitteeUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_EpochProcessing_SyncCommitteeUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_EpochProcessing_SyncCommitteeUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/epoch_processing/sync_committee_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_FastConfirmation">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_FastConfirmation" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_FastConfirmation (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/fast_confirmation: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_Finality">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_Finality" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_Finality (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/finality/finality/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_Forkchoice">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_Forkchoice" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_Forkchoice (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/fork_choice: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_LightClient_SingleMerkleProof">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_LightClient_SingleMerkleProof" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_LightClient_SingleMerkleProof (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/light_client/single_merkle_proof: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_LightClient_UpdateRanking">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_LightClient_UpdateRanking" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_LightClient_UpdateRanking (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/light_client/update_ranking/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_MerkleProof">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_MerkleProof" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_MerkleProof (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/merkle_proof/single_merkle_proof: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_Networking_ComputeCustodyColumnsForCustodyGroup">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_Networking_ComputeCustodyColumnsForCustodyGroup" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_Networking_ComputeCustodyColumnsForCustodyGroup (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/networking/compute_columns_for_custody_group/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_Networking_CustodyGroups">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_Networking_CustodyGroups" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_Networking_CustodyGroups (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/networking/get_custody_groups/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_Operations_Attestation">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_Operations_Attestation" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_Operations_Attestation (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/operations/attestation/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_Operations_AttesterSlashing">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_Operations_AttesterSlashing" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_Operations_AttesterSlashing (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/operations/attester_slashing/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_Operations_BLSToExecutionChange">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_Operations_BLSToExecutionChange" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_Operations_BLSToExecutionChange (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/operations/bls_to_execution_change/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_Operations_BlockHeader">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_Operations_BlockHeader" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_Operations_BlockHeader (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/operations/block_header/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_Operations_Consolidation">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_Operations_Consolidation" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_Operations_Consolidation (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/operations/consolidation_request/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_Operations_PayloadExecution">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_Operations_PayloadExecution" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_Operations_PayloadExecution (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/operations/execution_payload/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_Operations_ProposerSlashing">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_Operations_ProposerSlashing" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_Operations_ProposerSlashing (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/operations/proposer_slashing/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_Operations_SyncCommittee">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_Operations_SyncCommittee" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_Operations_SyncCommittee (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/operations/sync_aggregate/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_Operations_VoluntaryExit">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_Operations_VoluntaryExit" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_Operations_VoluntaryExit (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/operations/voluntary_exit/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_Operations_WithdrawalRequest">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_Operations_WithdrawalRequest" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_Operations_WithdrawalRequest (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/operations/withdrawal_request/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_Operations_Withdrawals">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_Operations_Withdrawals" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_Operations_Withdrawals (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/operations/withdrawals/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_Random">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_Random" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_Random (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/random/random/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_Rewards">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_Rewards" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_Rewards (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/rewards: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_SSZStatic">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_SSZStatic" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_SSZStatic (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/ssz_static: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_Sanity_Blocks">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_Sanity_Blocks" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_Sanity_Blocks (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/sanity/blocks/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_Sanity_Slots">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_Sanity_Slots" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_Sanity_Slots (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/sanity/slots/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Fulu_Transition">
+		<testcase classname="go_default_test" name="TestMinimal_Fulu_Transition" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Fulu_Transition (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/transition/core/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Phase0_EpochProcessing_EffectiveBalanceUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_Phase0_EpochProcessing_EffectiveBalanceUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Phase0_EpochProcessing_EffectiveBalanceUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/phase0/epoch_processing/effective_balance_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Phase0_EpochProcessing_Eth1DataReset">
+		<testcase classname="go_default_test" name="TestMinimal_Phase0_EpochProcessing_Eth1DataReset" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Phase0_EpochProcessing_Eth1DataReset (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/phase0/epoch_processing/eth1_data_reset/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Phase0_EpochProcessing_HistoricalRootsUpdate">
+		<testcase classname="go_default_test" name="TestMinimal_Phase0_EpochProcessing_HistoricalRootsUpdate" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Phase0_EpochProcessing_HistoricalRootsUpdate (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/phase0/epoch_processing/historical_roots_update/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Phase0_EpochProcessing_JustificationAndFinalization">
+		<testcase classname="go_default_test" name="TestMinimal_Phase0_EpochProcessing_JustificationAndFinalization" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Phase0_EpochProcessing_JustificationAndFinalization (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/phase0/epoch_processing/justification_and_finalization/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Phase0_EpochProcessing_ParticipationRecordUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_Phase0_EpochProcessing_ParticipationRecordUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Phase0_EpochProcessing_ParticipationRecordUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/phase0/epoch_processing/participation_record_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Phase0_EpochProcessing_RandaoMixesReset">
+		<testcase classname="go_default_test" name="TestMinimal_Phase0_EpochProcessing_RandaoMixesReset" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Phase0_EpochProcessing_RandaoMixesReset (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/phase0/epoch_processing/randao_mixes_reset/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Phase0_EpochProcessing_ResetRegistryUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_Phase0_EpochProcessing_ResetRegistryUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Phase0_EpochProcessing_ResetRegistryUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/phase0/epoch_processing/registry_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Phase0_EpochProcessing_RewardsAndPenalties">
+		<testcase classname="go_default_test" name="TestMinimal_Phase0_EpochProcessing_RewardsAndPenalties" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Phase0_EpochProcessing_RewardsAndPenalties (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/phase0/epoch_processing/rewards_and_penalties/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Phase0_EpochProcessing_Slashings">
+		<testcase classname="go_default_test" name="TestMinimal_Phase0_EpochProcessing_Slashings" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Phase0_EpochProcessing_Slashings (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/phase0/epoch_processing/slashings/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Phase0_EpochProcessing_SlashingsReset">
+		<testcase classname="go_default_test" name="TestMinimal_Phase0_EpochProcessing_SlashingsReset" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Phase0_EpochProcessing_SlashingsReset (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/phase0/epoch_processing/slashings_reset/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Phase0_Finality">
+		<testcase classname="go_default_test" name="TestMinimal_Phase0_Finality" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Phase0_Finality (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/phase0/finality/finality/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Phase0_Operations_Attestation">
+		<testcase classname="go_default_test" name="TestMinimal_Phase0_Operations_Attestation" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Phase0_Operations_Attestation (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/phase0/operations/attestation/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Phase0_Operations_AttesterSlashing">
+		<testcase classname="go_default_test" name="TestMinimal_Phase0_Operations_AttesterSlashing" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Phase0_Operations_AttesterSlashing (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/phase0/operations/attester_slashing/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Phase0_Operations_BlockHeader">
+		<testcase classname="go_default_test" name="TestMinimal_Phase0_Operations_BlockHeader" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Phase0_Operations_BlockHeader (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/phase0/operations/block_header/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Phase0_Operations_Deposit">
+		<testcase classname="go_default_test" name="TestMinimal_Phase0_Operations_Deposit" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Phase0_Operations_Deposit (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/phase0/operations/deposit/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Phase0_Operations_ProposerSlashing">
+		<testcase classname="go_default_test" name="TestMinimal_Phase0_Operations_ProposerSlashing" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Phase0_Operations_ProposerSlashing (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/phase0/operations/proposer_slashing/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Phase0_Operations_VoluntaryExit">
+		<testcase classname="go_default_test" name="TestMinimal_Phase0_Operations_VoluntaryExit" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Phase0_Operations_VoluntaryExit (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/phase0/operations/voluntary_exit/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Phase0_Random">
+		<testcase classname="go_default_test" name="TestMinimal_Phase0_Random" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Phase0_Random (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/phase0/random/random/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Phase0_Rewards">
+		<testcase classname="go_default_test" name="TestMinimal_Phase0_Rewards" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Phase0_Rewards (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/phase0/rewards: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Phase0_SSZStatic">
+		<testcase classname="go_default_test" name="TestMinimal_Phase0_SSZStatic" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Phase0_SSZStatic (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/phase0/ssz_static: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Phase0_Sanity_Blocks">
+		<testcase classname="go_default_test" name="TestMinimal_Phase0_Sanity_Blocks" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Phase0_Sanity_Blocks (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/phase0/sanity/blocks/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Phase0_Sanity_Slots">
+		<testcase classname="go_default_test" name="TestMinimal_Phase0_Sanity_Slots" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Phase0_Sanity_Slots (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/phase0/sanity/slots/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_Phase0_Shuffling_Core_Shuffle">
+		<testcase classname="go_default_test" name="TestMinimal_Phase0_Shuffling_Core_Shuffle" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Phase0_Shuffling_Core_Shuffle (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/phase0/shuffling/core/shuffle: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_UpgradeToDeneb">
+		<testcase classname="go_default_test" name="TestMinimal_UpgradeToDeneb" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_UpgradeToDeneb (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/deneb/fork/fork/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_UpgradeToElectra">
+		<testcase classname="go_default_test" name="TestMinimal_UpgradeToElectra" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_UpgradeToElectra (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/fork/fork/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_UpgradeToFulu">
+		<testcase classname="go_default_test" name="TestMinimal_UpgradeToFulu" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_UpgradeToFulu (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/fork/fork/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_electra_EpochProcessing_EffectiveBalanceUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_electra_EpochProcessing_EffectiveBalanceUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_electra_EpochProcessing_EffectiveBalanceUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/electra/epoch_processing/effective_balance_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_fulu_EpochProcessing_EffectiveBalanceUpdates">
+		<testcase classname="go_default_test" name="TestMinimal_fulu_EpochProcessing_EffectiveBalanceUpdates" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_fulu_EpochProcessing_EffectiveBalanceUpdates (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/epoch_processing/effective_balance_updates/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/go_default_test.TestMinimal_fulu_EpochProcessing_ProposerLookahead">
+		<testcase classname="go_default_test" name="TestMinimal_fulu_EpochProcessing_ProposerLookahead" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_fulu_EpochProcessing_ProposerLookahead (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/fulu/epoch_processing/proposer_lookahead/pyspec_tests: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+</testsuites>

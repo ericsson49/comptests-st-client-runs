@@ -1,0 +1,29 @@
+Consensus-layer compliance test results
+2 December 2026
+
+Client       Outcome
+Lighthouse   97 passed, 0 failed, 8 filtered out (compiled-suite rerun)
+Nimbus       12,900 passed, 0 failed, 0 skipped (JUnit XML)
+Prysm        All 3 Bazel targets failed (minimal, Gloas, and Heze)
+Teku         11,670 passed, 748 failed, 0 skipped (Gradle JUnit XML)
+
+The totals use each runner's reporting unit. Lighthouse reports Rust test
+functions, Nimbus and Teku report cases, and Prysm reports Bazel targets.
+
+Lighthouse
+  lighthouse/fixture-access.log   Fixture access trace from the original run
+  lighthouse/rerun.log            Outcome captured by running the existing
+                                  test binary with the Makefile's filters
+  lighthouse/rerun.exit-code      Process exit code from the rerun
+
+Nimbus
+  nimbus/reftests.xml                     Original JUnit report
+  nimbus/consensus_spec_tests_minimal.log  Original client log
+
+Prysm
+  prysm/bazel-command.log  Original Bazel output
+  prysm/minimal/           XML and console logs for each of the three targets
+
+Teku
+  teku/referenceTest.zip   Original JUnit XML and HTML reports
+  After extracting the ZIP, open reports/tests/referenceTest/index.html.

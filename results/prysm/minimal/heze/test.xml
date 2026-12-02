@@ -1,0 +1,7 @@
+<testsuites>
+	<testsuite errors="0" failures="1" skipped="0" tests="1" time="0.000" name="testing/spectest/minimal/heze/go_default_test.TestMinimal_Heze_SSZStatic">
+		<testcase classname="go_default_test" name="TestMinimal_Heze_SSZStatic" time="0.000">
+			<failure message="Failed" type="">--- FAIL: TestMinimal_Heze_SSZStatic (0.00s)&#xA;    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/heze/ssz_static: could not locate file&#xA;</failure>
+		</testcase>
+	</testsuite>
+</testsuites>

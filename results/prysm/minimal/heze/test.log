@@ -1,0 +1,6 @@
+exec ${PAGER:-/usr/bin/less} "$0" || exit 1
+Executing tests from //testing/spectest/minimal/heze:go_default_test
+-----------------------------------------------------------------------------
+--- FAIL: TestMinimal_Heze_SSZStatic (0.00s)
+    assertions.go:158: utils.go:79 Unexpected error: Runfile tests/minimal/heze/ssz_static: could not locate file
+FAIL
