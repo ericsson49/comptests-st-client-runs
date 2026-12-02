@@ -3,7 +3,7 @@ Consensus-layer compliance test results
 
 Client       Outcome
 Lighthouse   97 passed, 0 failed, 8 filtered out (compiled-suite rerun)
-Nimbus       12,900 passed, 0 failed, 0 skipped (JUnit XML)
+Nimbus       12,900 passed, 0 failed, 0 skipped (unittest2 XML)
 Prysm        All 3 Bazel targets failed (minimal, Gloas, and Heze)
 Teku         11,670 passed, 748 failed, 0 skipped (Gradle JUnit XML)
 
@@ -17,7 +17,7 @@ Lighthouse
   lighthouse/rerun.exit-code      Process exit code from the rerun
 
 Nimbus
-  nimbus/reftests.xml                     Original JUnit report
+  nimbus/reftests.xml                     Original JUnit-compatible XML report
   nimbus/consensus_spec_tests_minimal.log  Original client log
 
 Prysm
